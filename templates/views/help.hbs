@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+
+<body>
+  {{> header}}
+
+  <main class="container">
+    <section class="help-card">
+      <h1>Need Help?</h1>
+      <p class="help-intro">
+        Clima is designed to be simple and intuitive. Below you'll find a quick
+        guide on how to use the app and get the most accurate weather results.
+      </p>
+
+      <div class="help-section">
+        <h3>🌤 How to Use Clima</h3>
+        <ol>
+          <li>Enter a city or location in the search field.</li>
+          <li>Select your preferred temperature unit (Fahrenheit or Celsius).</li>
+          <li>Click <strong>Search</strong> to view the current weather.</li>
+        </ol>
+      </div>
+
+      <div class="help-section">
+        <h3>📏 Temperature Units</h3>
+        <p>
+          Clima supports both <strong>Fahrenheit (°F)</strong> and
+          <strong>Celsius (°C)</strong>. You can switch units at any time before
+          searching to match your preference.
+        </p>
+      </div>
+
+      <div class="help-section">
+        <h3>⚠️ Troubleshooting</h3>
+        <ul>
+          <li>Make sure the location name is spelled correctly.</li>
+          <li>Try using a city name instead of a full address.</li>
+          <li>If no data appears, the weather service may be temporarily unavailable.</li>
+        </ul>
+      </div>
+
+      <div class="help-footer">
+        <p>
+          Still having trouble? Try refreshing the page or searching for a
+          different location.
+        </p>
+      </div>
+      <!--FAQ-->
+      <div class="help-section">
+  <h3>❓ Frequently Asked Questions</h3>
+
+  <div class="faq-item">
+    <h4>How accurate is the weather data?</h4>
+    <p>
+      Clima uses real time data from a trusted third party weather API.
+      While forecasts are generally accurate, conditions may change
+      rapidly depending on location.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h4>Why can't I find my city?</h4>
+    <p>
+      Try searching by city name only, without extra details like street
+      addresses or zip codes. Smaller towns may return broader regional
+      results.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h4>Can I switch between Fahrenheit and Celsius?</h4>
+    <p>
+      Yes. Use the unit selector before searching to choose your preferred
+      temperature unit.
+    </p>
+  </div>
+</div>
+    </section>
+  </main>
+  {{> footer}}
+</body>
+</html>
+

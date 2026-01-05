@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{{title}}</title>
+ <link rel="stylesheet" href="/css/styles.css" />
+</head>
+
+<body>
+  {{> header}}
+
+  <main class="container">
+  <section class="weather-hero">
+    <h1 class="hero-title">Check the Weather</h1>
+    <p class="hero-subtitle">Real time forecasts anywhere in the world at your fingertips</p>
+
+    <form class="weather-form">
+      <input
+        type="text"
+        placeholder="Enter city or location"
+        name="address"
+        required
+      />
+
+      <select name="units">
+        <option value="imperial">Fahrenheit (°F)</option>
+        <option value="metric">Celsius (°C)</option>
+      </select>
+
+      <button>Search</button>
+    </form>
+  </section>
+
+  <section class="weather-card hidden" id="weather-card">
+    <h2 id="location"></h2>
+    <p class="weather-desc" id="forecast"></p>
+  </section>
+</main>
+    <section class="features">
+  <div class="feature">
+    <h3>⚡ Fast Results</h3>
+    <p>Instant weather data with no page reloads.</p>
+  </div>
+
+  <div class="feature">
+    <h3>🌍 Global Coverage</h3>
+    <p>Search cities and locations worldwide.</p>
+  </div>
+
+  <div class="feature">
+    <h3>🌡 Unit Control</h3>
+    <p>Switch between Fahrenheit and Celsius easily.</p>
+  </div>
+</section>
+
+
+  {{> footer}}
+
+  <script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+
+<body>
+  {{> header}}
+
+  <main class="container">
+  <section class="about-card">
+    <div class="about-grid">
+
+      <!-- IMAGE -->
+      <div class="about-image">
+        <img
+          src="/img/brittany-ramirez.jpg"
+          alt="Brittany Ramirez headshot"
+          class="about-headshot"
+        />
+      </div>
+
+        <!-- Content -->
+        <div class="about-content">
+          <h1 class="typewriter">
+        Hi, I'm Brittany Ramirez
+        </h1>
+
+        <p class="subtitle">
+        Full-Stack Developer • Road to Hire Apprentice
+        </p>
+
+          <p class="about-intro">
+            I'm a full stack developer in training through Road to Hire,
+            focused on building clean, user friendly, real world applications.
+          </p>
+
+          <p>
+          <strong>Clima</strong> is a modern        weather application that allows users to
+          search for real time weather conditions by city or location, with support
+          for both Fahrenheit and Celsius units.
+          </p>
+
+          <p>
+          The app integrates external weather APIs and combines a Node.js + Express
+          backend with a clean, responsive frontend to deliver accurate forecasts
+          through an intuitive user experience.
+          </p>
+
+
+          <p>
+            I enjoy turning complex problems into simple, elegant solutions and
+            building applications that feel intuitive, modern, and accessible.
+          </p>
+
+          <!-- CTA -->
+          <p class="about-cta">
+            Explore my work or connect with me below:
+          </p>
+
+          <div class="about-actions">
+            <a
+              href="https://github.com/brittanyramirez"
+              target="_blank"
+              class="btn btn-primary"
+            >
+              View GitHub
+            </a>
+
+            <a
+              href="https://www.linkedin.com/in/brittany-ramirez-4208bb38a/"
+              target="_blank"
+              class="btn btn-primary"
+            >
+              Connect on LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  {{> footer}}
+</body>
+</html>
